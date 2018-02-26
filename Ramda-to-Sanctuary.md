@@ -223,7 +223,7 @@ Ramda                         | Sanctuary
 `R.uniqBy()`                  |
 `R.uniqWith()`                |
 `R.unless(f, g, x)`           | `S.unless(f, g, x)`
-`R.unnest()`                  |
+`R.unnest(m)`                 | `S.join(m)`
 `R.until()`                   |
 `R.update()`                  |
 `R.useWith()`                 |
