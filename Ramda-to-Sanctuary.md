@@ -1,240 +1,240 @@
-Ramda                       | Sanctuary
-----------------------------|-----------
-`add(a, b)`                 | `add(a, b)`
-`addIndex(f)`               | ``
-`adjust(f, i, xs)`          | ``
-`all(f, xs)`                | ``
-`allPass(fs, x)`            | `allPass(fs, x)`
-`always(x)`                 | `K(x)`
-`and(a, b)`                 | `and(a, b)`
-`any(f, x)`                 | ``
-`anyPass(f, xs)`            | `anyPass(f, xs)`
-`ap(a, b)`                  | `ap(a, b)`
-`aperture()`                | ``
-`append(x, xs)`             | `append(x, xs)`
-`apply()`                   | ``
-`applySpec()`               | ``
-`ascend()`                  | ``
-`assoc(s, x, o)`            | `insert(s, x, o)`
-`assocPath()`               | ``
-`binary(f)`                 | `curry2(f)`
-`bind()`                    | ``
-`both(f, g)`                | `allPass([f, g])`
-`call(f, x)`                | `A(f, x)`
-`chain(a, b)`               | `chain(a, b)`
-`clamp(a, b)`               | ``
-`clone()`                   | ``
-`comparator()`              | ``
-`complement(f)`             | `complement(f)`
-`compose(f, g)`             | `compose(f, g)`
-`composeK(f, g)`            | `compose(chain(f), g)`
-`composeP()`                | ``
-`concat(xs, ys)`            | `concat(xs, ys)`
-`cond()`                    | ``
-`construct()`               | ``
-`constructN()`              | ``
-`contains()`                | ``
-`converge()`                | ``
-`countBy()`                 | ``
-`curry(f)`                  | `curry<n>(f)`
-`curryN(f)`                 | `curry<n>(f)`
-`dec(x)`                    | `sub(1)(x)`
-`defaultTo(x, y)`           | `compose(fromMaybe(x), toMaybe, y)`
-`descend()`                 | ``
-`difference()`              | ``
-`differenceWith()`          | ``
-`dissoc(s, o)`              | `remove(s, o)`
-`dissocPath()`              | ``
-`divide(x, y)`              | `div(x, y)`
-`drop(i, xs)`               | `fromMaybe([], drop(i, xs))`
-`dropLast()`                | `fromMaybe([], dropLast(i, xs))`
-`dropLastWhile()`           | ``
-`dropRepeats()`             | ``
-`dropRepeatsWith()`         | ``
-`dropWhile(f, xs)`          | `dropWhile(f, xs)`
-`either(f, g)`              | `anyPass([f, g])`
-`empty(x)`                  | `empty(x.constructor)`
-`eqBy(f, a, b)`             | `on(equals, f, a, b)`
-`eqProps(x, a, b)`          | `on(equals, prop(x), a, b)`
-`equals(a, b)`              | `equals(a, b)`
-`evolve(a, b)`              | `ap(b, a)`
-`F(x)`                      | `K(false, x)`
-`filter(f, xs)`             | `filter(f, xs)`
-`find(f, xs)`               | `find(f, xs)`
-`findIndex()`               | `findIndex(f, xs)`
-`findLast()`                | ``
-`findLastIndex()`           | ``
-`flatten(xs)`               | ``
-`flip(f)`                   | `flip(f)`
-`forEach()`                 | ``
-`forEachObjIndexed()`       | ``
-`fromPairs(xs)`             | `fromPairs(xs)`
-`groupBy()`                 | ``
-`groupWith()`               | ``
-`gt(x, y)`                  | `gt_(x, y)`
-`gte(x, y)`                 | `gte_(x, y)`
-`has()`                     | ``
-`hasIn()`                   | ``
-`head(xs)`                  | `head(xs)` returns Maybe
-`identical()`               | ``
-`identity(x)`               | `I(x)`
-`ifElse()`                  | ``
-`inc(x)`                    | `add(1)(x)`
-`indexBy()`                 | ``
-`indexOf()`                 | ``
-`init(xs)`                  | `init(xs)` returns Maybe
-`insert()`                  | ``
-`insertAll()`               | ``
-`intersection()`            | ``
-`intersectionWith()`        | ``
-`intersperse()`             | ``
-`into()`                    | ``
-`invert()`                  | ``
-`invertObj()`               | ``
-`invoker()`                 | ``
-`is(X, x)`                  | `is(X, x)`
-`isArrayLike()`             | ``
-`isEmpty()`                 | ``
-`isNil()`                   | ``
-`join()`                    | ``
-`juxt()`                    | ``
-`keys(o)`                   | `keys(o)`
-`keysIn()`                  | ``
-`last(xs)`                  | `last(xs)` returns Maybe
-`lastIndexOf()`             | ``
-`length(xs)`                | `size(xs)` generalized over Foldable
-`lens()`                    | ``
-`lensIndex()`               | ``
-`lensPath()`                | ``
-`lensProp()`                | ``
-`lift()`                    | ``
-`liftN()`                   | ``
-`lt(x, y)`                  | `lt(x, y)`
-`lte(x, y)`                 | `lte(x, y)`
-`map(f, xs)`                | `map(f, xs)`
-`mapAccum()`                | ``
-`mapAccumRight()`           | ``
-`mapObjIndexed()`           | ``
-`match()`                   | ``
-`mathMod()`                 | ``
-`max(x, y)`                 | `max(x, y)`
-`maxBy()`                   | ``
-`mean()`                    | ``
-`median()`                  | ``
-`memoize()`                 | ``
-`merge(o1, o2)`             | `concat(o1, o2)`
-`mergeAll()`                | ``
-`mergeWith()`               | ``
-`mergeWithKey()`            | ``
-`min(x, y)`                 | `min(x, y)`
-`minBy()`                   | ``
-`modulo()`                  | ``
-`multiply(x, y)`            | `mult(x, y)`
-`nAry()`                    | ``
-`negate(x)`                 | `mult(-1)(x)`
-`none()`                    | ``
-`not(b)`                    | `not(b)`
-`nth(n, xs)`                | `at(n, xs)` returns Maybe
-`nthArg()`                  | ``
-`objOf(s, x)`               | `singleton(s, x)`
-`of(x)`                     | `of(typeRep, x)`
-`omit()`                    | ``
-`once()`                    | ``
-`or(x, y)`                  | `or(x, y)`
-`over()`                    | ``
-`pair()`                    | ``
-`partial()`                 | ``
-`partialRight()`            | ``
-`partition()`               | ``
-`path(p, o)`                | `props(p, o)`
-`pathEq()`                  | ``
-`pathOr()`                  | ``
-`pathSatisfies()`           | ``
-`pick()`                    | ``
-`pickAll()`                 | ``
-`pickBy()`                  | ``
-`pipe(f1, f2, ...)`         | `pipe([f1, f2, ...])`
-`pipeK()`                   | ``
-`pipeP()`                   | ``
-`pluck(p, xs)`              | `map(prop(p), xs)`
-`prepend(x, xs)`            | `prepend(x, xs)`
-`product(xs)`               | `product(xs)`
-`project()`                 | ``
-`prop(s, o)`                | `prop(s, o)`
-`propEq()`                  | ``
-`propIs()`                  | ``
-`propOr(x, y z)`            | `compose(fromMaybe(x), get(K(true), y))(z)`
-`props`                     | ``
-`propSatisfies()`           | ``
-`range(n, m)`               | `range(n, m)`
-`reduce(f, d, xs)`          | `reduce(f, d, xs)`
-`reduceBy()`                | ``
-`reduced()`                 | ``
-`reduceRight()`             | ``
-`reduceWhile()`             | ``
-`reject()`                  | ``
-`remove()`                  | ``
-`repeat()`                  | ``
-`replace()`                 | ``
-`reverse(xs)`               | `reverse(xs)`
-`scan()`                    | ``
-`sequence(f, xs)`           | `sequence(F, xs)` takes a type representative
-`set()`                     | ``
-`slice(n, m, xs)`           | `slice(n, m, xs)` returns Maybe
-`sort(xs)`                  | `sort(xs)`
-`sortBy(f, xs)`             | `sortBy(f, xs)`
-`sortWith()`                | ``
-`split(str, s)`             | `splitOn(str, s)`
-`split(regex, s)`           | `splitOnRegex(regex, s)`
-`splitAt()`                 | ``
-`splitEvery()`              | ``
-`splitWhen()`               | ``
-`subtract(x, y)`            | `sub(x, y)`
-`sum(xs)`                   | `sum(xs)`
-`symmetricDifference()`     | ``
-`symmetricDifferenceWith()` | ``
-`T(x)`                      | `K(true)(x)`
-`tail(xs)`                  | `tail(xs)` returns Maybe
-`take(n, xs)`               | `take(n, xs)` returns Maybe
-`takeLast(n, xs)`           | `takeLast(n, xs)` returns Maybe
-`takeLastWhile()`           | ``
-`takeWhile(f, xs)`          | `takeWhile(f, xs)` returns Maybe, doesn't work with String
-`tap()`                     | ``
-`test(r, s)`                | `test(r, s)`
-`times()`                   | ``
-`toLower(s)`                | `toLower(s)`
-`toPairs(o)`                | `pairs(o)`
-`toPairsIn()`               | ``
-`toString(x)`               | `toString(x)`
-`toUpper(s)`                | `toUpper(s)`
-`transduce()`               | ``
-`transpose()`               | ``
-`traverse(f, g, xs)`        | `traverse(F, g, xs)`
-`trim(s)`                   | `trim(s)`
-`tryCatch()`                | ``
-`type(s)`                   | `type(x).name`
-`unapply()`                 | ``
-`unary()`                   | ``
-`uncurryN()`                | ``
-`unfold(f :: b -> [a], d)`  | `unfoldr(f :: b -> Maybe (Pair a b), d)`
-`union()`                   | ``
-`unionWith()`               | ``
-`uniq()`                    | ``
-`uniqBy()`                  | ``
-`uniqWith()`                | ``
-`unless(f, g, x)`           | `unless(f, g, x)`
-`unnest()`                  | ``
-`until()`                   | ``
-`update()`                  | ``
-`useWith()`                 | ``
-`values(o)`                 | `values(o)` all values must be of the same type
-`valuesIn()`                | ``
-`view()`                    | ``
-`when(f, g, x)`             | `when(f, g, x)`
-`where()`                   | ``
-`whereEq()`                 | ``
-`without()`                 | ``
-`xprod(xs, ys)`             | `lift2(x => y => [x, y], xs, ys)`
-`zip()`                     | ``
-`zipObj()`                  | ``
-`zipWith()`                 | ``
+Ramda                         | Sanctuary
+------------------------------|------------------------------
+`R.add(a, b)`                 | `S.add(a, b)`
+`R.addIndex(f)`               |
+`R.adjust(f, i, xs)`          |
+`R.all(f, xs)`                |
+`R.allPass(fs, x)`            | `S.allPass(fs, x)`
+`R.always(x)`                 | `S.K(x)`
+`R.and(a, b)`                 | `S.and(a, b)`
+`R.any(f, x)`                 |
+`R.anyPass(f, xs)`            | `S.anyPass(f, xs)`
+`R.ap(a, b)`                  | `S.ap(a, b)`
+`R.aperture()`                |
+`R.append(x, xs)`             | `S.append(x, xs)`
+`R.apply()`                   |
+`R.applySpec()`               |
+`R.ascend()`                  |
+`R.assoc(s, x, o)`            | `S.insert(s, x, o)`
+`R.assocPath()`               |
+`R.binary(f)`                 | `S.curry2(f)`
+`R.bind()`                    |
+`R.both(f, g)`                | `S.allPass([f, g])`
+`R.call(f, x)`                | `S.A(f, x)`
+`R.chain(a, b)`               | `S.chain(a, b)`
+`R.clamp(a, b)`               |
+`R.clone()`                   |
+`R.comparator()`              |
+`R.complement(f)`             | `S.complement(f)`
+`R.compose(f, g)`             | `S.compose(f, g)`
+`R.composeK(f, g)`            | `S.compose(S.chain(f), g)`
+`R.composeP()`                |
+`R.concat(xs, ys)`            | `S.concat(xs, ys)`
+`R.cond()`                    |
+`R.construct()`               |
+`R.constructN()`              |
+`R.contains()`                |
+`R.converge()`                |
+`R.countBy()`                 |
+`R.curry(f)`                  | `S.curry<n>(f)`
+`R.curryN(f)`                 | `S.curry<n>(f)`
+`R.dec(x)`                    | `S.sub(1)(x)`
+`R.defaultTo(x, y)`           | `S.compose(S.fromMaybe(x), S.toMaybe, y)`
+`R.descend()`                 |
+`R.difference()`              |
+`R.differenceWith()`          |
+`R.dissoc(s, o)`              | `S.remove(s, o)`
+`R.dissocPath()`              |
+`R.divide(x, y)`              | `S.div(x, y)`
+`R.drop(i, xs)`               | `S.fromMaybe([], S.drop(i, xs))`
+`R.dropLast()`                | `S.fromMaybe([], S.dropLast(i, xs))`
+`R.dropLastWhile()`           |
+`R.dropRepeats()`             |
+`R.dropRepeatsWith()`         |
+`R.dropWhile(f, xs)`          | `S.dropWhile(f, xs)`
+`R.either(f, g)`              | `S.anyPass([f, g])`
+`R.empty(x)`                  | `S.empty(x.constructor)`
+`R.eqBy(f, a, b)`             | `S.on(S.equals, f, a, b)`
+`R.eqProps(x, a, b)`          | `S.on(S.equals, S.prop(x), a, b)`
+`R.equals(a, b)`              | `S.equals(a, b)`
+`R.evolve(a, b)`              | `S.ap(b, a)`
+`R.F(x)`                      | `S.K(false, x)`
+`R.filter(f, xs)`             | `S.filter(f, xs)`
+`R.find(f, xs)`               | `S.find(f, xs)`
+`R.findIndex()`               | `S.findIndex(f, xs)`
+`R.findLast()`                |
+`R.findLastIndex()`           |
+`R.flatten(xs)`               |
+`R.flip(f)`                   | `S.flip(f)`
+`R.forEach()`                 |
+`R.forEachObjIndexed()`       |
+`R.fromPairs(xs)`             | `S.fromPairs(xs)`
+`R.groupBy()`                 |
+`R.groupWith()`               |
+`R.gt(x, y)`                  | `S.gt_(x, y)`
+`R.gte(x, y)`                 | `S.gte_(x, y)`
+`R.has()`                     |
+`R.hasIn()`                   |
+`R.head(xs)`                  | `S.head(xs)` returns Maybe
+`R.identical()`               |
+`R.identity(x)`               | `S.I(x)`
+`R.ifElse()`                  |
+`R.inc(x)`                    | `S.add(1)(x)`
+`R.indexBy()`                 |
+`R.indexOf()`                 |
+`R.init(xs)`                  | `S.init(xs)` returns Maybe
+`R.insert()`                  |
+`R.insertAll()`               |
+`R.intersection()`            |
+`R.intersectionWith()`        |
+`R.intersperse()`             |
+`R.into()`                    |
+`R.invert()`                  |
+`R.invertObj()`               |
+`R.invoker()`                 |
+`R.is(X, x)`                  | `S.is(X, x)`
+`R.isArrayLike()`             |
+`R.isEmpty()`                 |
+`R.isNil()`                   |
+`R.join()`                    |
+`R.juxt()`                    |
+`R.keys(o)`                   | `S.keys(o)`
+`R.keysIn()`                  |
+`R.last(xs)`                  | `S.last(xs)` returns Maybe
+`R.lastIndexOf()`             |
+`R.length(xs)`                | `S.size(xs)` generalized over Foldable
+`R.lens()`                    |
+`R.lensIndex()`               |
+`R.lensPath()`                |
+`R.lensProp()`                |
+`R.lift()`                    |
+`R.liftN()`                   |
+`R.lt(x, y)`                  | `S.lt(x, y)`
+`R.lte(x, y)`                 | `S.lte(x, y)`
+`R.map(f, xs)`                | `S.map(f, xs)`
+`R.mapAccum()`                |
+`R.mapAccumRight()`           |
+`R.mapObjIndexed()`           |
+`R.match()`                   |
+`R.mathMod()`                 |
+`R.max(x, y)`                 | `S.max(x, y)`
+`R.maxBy()`                   |
+`R.mean()`                    |
+`R.median()`                  |
+`R.memoize()`                 |
+`R.merge(o1, o2)`             | `S.concat(o1, o2)`
+`R.mergeAll()`                |
+`R.mergeWith()`               |
+`R.mergeWithKey()`            |
+`R.min(x, y)`                 | `S.min(x, y)`
+`R.minBy()`                   |
+`R.modulo()`                  |
+`R.multiply(x, y)`            | `S.mult(x, y)`
+`R.nAry()`                    |
+`R.negate(x)`                 | `S.mult(-1)(x)`
+`R.none()`                    |
+`R.not(b)`                    | `S.not(b)`
+`R.nth(n, xs)`                | `S.at(n, xs)` returns Maybe
+`R.nthArg()`                  |
+`R.objOf(s, x)`               | `S.singleton(s, x)`
+`R.of(x)`                     | `S.of(typeRep, x)`
+`R.omit()`                    |
+`R.once()`                    |
+`R.or(x, y)`                  | `S.or(x, y)`
+`R.over()`                    |
+`R.pair()`                    |
+`R.partial()`                 |
+`R.partialRight()`            |
+`R.partition()`               |
+`R.path(p, o)`                | `S.props(p, o)`
+`R.pathEq()`                  |
+`R.pathOr()`                  |
+`R.pathSatisfies()`           |
+`R.pick()`                    |
+`R.pickAll()`                 |
+`R.pickBy()`                  |
+`R.pipe(f1, f2, ...)`         | `S.pipe([f1, f2, ...])`
+`R.pipeK()`                   |
+`R.pipeP()`                   |
+`R.pluck(p, xs)`              | `S.map(S.prop(p), xs)`
+`R.prepend(x, xs)`            | `S.prepend(x, xs)`
+`R.product(xs)`               | `S.product(xs)`
+`R.project()`                 |
+`R.prop(s, o)`                | `S.prop(s, o)`
+`R.propEq()`                  |
+`R.propIs()`                  |
+`R.propOr(x, y z)`            | `S.compose(S.fromMaybe(x), S.get(S.K(true), y))(z)`
+`R.props`                     |
+`R.propSatisfies()`           |
+`R.range(n, m)`               | `S.range(n, m)`
+`R.reduce(f, d, xs)`          | `S.reduce(f, d, xs)`
+`R.reduceBy()`                |
+`R.reduced()`                 |
+`R.reduceRight()`             |
+`R.reduceWhile()`             |
+`R.reject()`                  |
+`R.remove()`                  |
+`R.repeat()`                  |
+`R.replace()`                 |
+`R.reverse(xs)`               | `S.reverse(xs)`
+`R.scan()`                    |
+`R.sequence(f, xs)`           | `S.sequence(F, xs)` takes a type representative
+`R.set()`                     |
+`R.slice(n, m, xs)`           | `S.slice(n, m, xs)` returns Maybe
+`R.sort(xs)`                  | `S.sort(xs)`
+`R.sortBy(f, xs)`             | `S.sortBy(f, xs)`
+`R.sortWith()`                |
+`R.split(str, s)`             | `S.splitOn(str, s)`
+`R.split(regex, s)`           | `S.splitOnRegex(regex, s)`
+`R.splitAt()`                 |
+`R.splitEvery()`              |
+`R.splitWhen()`               |
+`R.subtract(x, y)`            | `S.sub(x, y)`
+`R.sum(xs)`                   | `S.sum(xs)`
+`R.symmetricDifference()`     |
+`R.symmetricDifferenceWith()` |
+`R.T(x)`                      | `S.K(true)(x)`
+`R.tail(xs)`                  | `S.tail(xs)` returns Maybe
+`R.take(n, xs)`               | `S.take(n, xs)` returns Maybe
+`R.takeLast(n, xs)`           | `S.takeLast(n, xs)` returns Maybe
+`R.takeLastWhile()`           |
+`R.takeWhile(f, xs)`          | `S.takeWhile(f, xs)` returns Maybe, doesn't work with String
+`R.tap()`                     |
+`R.test(r, s)`                | `S.test(r, s)`
+`R.times()`                   |
+`R.toLower(s)`                | `S.toLower(s)`
+`R.toPairs(o)`                | `S.pairs(o)`
+`R.toPairsIn()`               |
+`R.toString(x)`               | `S.toString(x)`
+`R.toUpper(s)`                | `S.toUpper(s)`
+`R.transduce()`               |
+`R.transpose()`               |
+`R.traverse(f, g, xs)`        | `S.traverse(F, g, xs)`
+`R.trim(s)`                   | `S.trim(s)`
+`R.tryCatch()`                |
+`R.type(s)`                   | `S.type(x).name`
+`R.unapply()`                 |
+`R.unary()`                   |
+`R.uncurryN()`                |
+`R.unfold(f :: b -> [a], d)`  | `S.unfoldr(f :: b -> Maybe (Pair a b), d)`
+`R.union()`                   |
+`R.unionWith()`               |
+`R.uniq()`                    |
+`R.uniqBy()`                  |
+`R.uniqWith()`                |
+`R.unless(f, g, x)`           | `S.unless(f, g, x)`
+`R.unnest()`                  |
+`R.until()`                   |
+`R.update()`                  |
+`R.useWith()`                 |
+`R.values(o)`                 | `S.values(o)` all values must be of the same type
+`R.valuesIn()`                |
+`R.view()`                    |
+`R.when(f, g, x)`             | `S.when(f, g, x)`
+`R.where()`                   |
+`R.whereEq()`                 |
+`R.without()`                 |
+`R.xprod(xs, ys)`             | `S.lift2(x => y => [x, y], xs, ys)`
+`R.zip()`                     |
+`R.zipObj()`                  |
+`R.zipWith()`                 |
