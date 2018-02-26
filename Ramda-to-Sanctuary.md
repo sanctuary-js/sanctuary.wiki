@@ -96,7 +96,7 @@ Ramda                         | Sanctuary
 `R.isArrayLike()`             |
 `R.isEmpty()`                 |
 `R.isNil()`                   |
-`R.join()`                    |
+`R.join(sep, ss)`             | `S.joinWith(sep, ss)`
 `R.juxt()`                    |
 `R.keys(o)`                   | `S.keys(o)`
 `R.keysIn()`                  |
