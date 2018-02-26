@@ -33,7 +33,7 @@ Ramda                         | Sanctuary
 `R.cond()`                    |
 `R.construct()`               |
 `R.constructN()`              |
-`R.contains()`                |
+`R.contains(xs)`              | `S.elem(xs)` generalized over Foldable
 `R.converge()`                |
 `R.countBy()`                 |
 `R.curry(f)`                  | `S.curry<n>(f)`
