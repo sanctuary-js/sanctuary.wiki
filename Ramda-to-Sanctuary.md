@@ -131,7 +131,7 @@ Ramda                         | Sanctuary
 `R.modulo()`                  |
 `R.multiply(x, y)`            | `S.mult(x, y)`
 `R.nAry()`                    |
-`R.negate(x)`                 | `S.mult(-1)(x)`
+`R.negate(x)`                 | `S.negate(x)`
 `R.none()`                    |
 `R.not(b)`                    | `S.not(b)`
 `R.nth(n, xs)`                | `S.at(n, xs)` returns Maybe
