@@ -5,7 +5,7 @@ Ramda                         | Sanctuary
 `R.adjust(f, i, xs)`          |
 `R.all(f, xs)`                |
 `R.allPass(fs, x)`            | `S.allPass(fs, x)`
-`R.always(x)`                 | `S.K(x)`
+`R.always(x)()`               | `S.K(x)(y)`
 `R.and(a, b)`                 | `S.and(a, b)`
 `R.any(f, x)`                 |
 `R.anyPass(f, xs)`            | `S.anyPass(f, xs)`
