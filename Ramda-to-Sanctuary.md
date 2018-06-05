@@ -62,7 +62,7 @@ Ramda                         | Sanctuary
 `R.filter(f, xs)`             | `S.filter (f) (xs)`
 `R.find(f, xs)`               | `S.find (f) (xs)` generalized to Foldable
 `R.findIndex()`               |
-`R.findLast()`                | `S.find (f) (S.reverse(xs))
+`R.findLast()`                | `S.find (f) (S.reverse(xs))`
 `R.findLastIndex()`           |
 `R.flatten(xs)`               |
 `R.flip(f)`                   | `S.flip (f)` generalized to Functor
