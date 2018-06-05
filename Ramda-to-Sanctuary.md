@@ -75,14 +75,14 @@ Ramda                         | Sanctuary
 `R.gte(x, y)`                 | `S.gte (y) (x)` generalized to Ord, order is reversed to facilitate partial application
 `R.has()`                     |
 `R.hasIn()`                   |
-`R.head(xs)`                  | `S.head(xs)` returns a Maybe
+`R.head(xs)`                  | `S.head (xs)` returns a Maybe
 `R.identical()`               |
-`R.identity(x)`               | `S.I(x)`
+`R.identity(x)`               | `S.I (x)`
 `R.ifElse()`                  |
 `R.inc(x)`                    | `S.add (1) (x)`
 `R.indexBy()`                 |
 `R.indexOf()`                 |
-`R.init(xs)`                  | `S.init(xs)` returns a Maybe
+`R.init(xs)`                  | `S.init (xs)` returns a Maybe
 `R.insert()`                  |
 `R.insertAll()`               |
 `R.intersection()`            |
@@ -92,7 +92,7 @@ Ramda                         | Sanctuary
 `R.invert()`                  |
 `R.invertObj()`               |
 `R.invoker()`                 |
-`R.is(X, x)`                  | `S.is(X) (x)`
+`R.is(X, x)`                  | `S.is (X) (x)`
 `R.isArrayLike()`             |
 `R.isEmpty()`                 |
 `R.isNil()`                   |
@@ -145,7 +145,7 @@ Ramda                         | Sanctuary
 `R.pair(x, y)`                | `S.Pair (x) (y)` returns a Pair
 `R.partial()`                 |
 `R.partialRight()`            |
-`R.partition(f, xs)`          | `S.Pair(S.filter (f) (xs)) (S.filter (S.complement (f)) (xs))` returns a Pair
+`R.partition(f, xs)`          | `S.Pair (S.filter (f) (xs)) (S.filter (S.complement (f)) (xs))` returns a Pair
 `R.path(p, o)`                | `S.props (p) (o)`
 `R.pathEq()`                  |
 `R.pathOr()`                  |
@@ -198,7 +198,7 @@ Ramda                         | Sanctuary
 `R.take(n, xs)`               | `S.take (n) (xs)` returns a Maybe
 `R.takeLast(n, xs)`           | `S.takeLast (n) (xs)` returns a Maybe
 `R.takeLastWhile()`           |
-`R.takeWhile(f, xs)`          | `S.takeWhile(f, xs)` returns a Maybe, doesn't work with String
+`R.takeWhile(f, xs)`          | `S.takeWhile (f) (xs)` returns a Maybe, doesn't work with String
 `R.tap()`                     |
 `R.test(r, s)`                | `S.test (r) (s)`
 `R.times()`                   |
@@ -234,7 +234,7 @@ Ramda                         | Sanctuary
 `R.where()`                   |
 `R.whereEq()`                 |
 `R.without()`                 |
-`R.xprod(xs, ys)`             | `S.lift2 (x => y => S.Pair (x) (y), xs, ys)` returns an Array of Pairs, generalized to Apply
+`R.xprod(xs, ys)`             | `S.lift2 (S.Pair) (xs) (ys)` returns an Array of Pairs
 `R.zip(xs, ys)`               | `S.zip (xs) (ys)` returns an Array of Pairs
 `R.zipObj(xs, ys)`            | `S.fromPairs (S.zip (xs) (ys))` 
 `R.zipWith(f, xs, ys)`        | `S.zipWith (f) (xs) (ys)`
