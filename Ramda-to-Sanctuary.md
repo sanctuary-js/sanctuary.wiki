@@ -119,7 +119,7 @@ Ramda                         | Sanctuary
 `R.mathMod()`                 |
 `R.max(x, y)`                 | `S.max (x) (y)` generalized to Ord
 `R.maxBy()`                   |
-`R.mean()`                    |
+`R.mean(xs)`                  | `S.mean (xs)` generalized to Foldable, returns a Maybe
 `R.median()`                  |
 `R.memoize()`                 |
 `R.merge(o1, o2)`             | `S.concat (o1) (o2)`
