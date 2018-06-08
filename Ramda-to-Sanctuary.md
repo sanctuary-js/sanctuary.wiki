@@ -59,7 +59,7 @@ Ramda                         | Sanctuary
 `R.equals(a, b)`              | `S.equals (a) (b)`
 `R.evolve(a, b)`              | `S.ap (b) (a)` generalized to Apply
 `R.F(x)`                      | `S.K (false) (x)`
-`R.filter(f, xs)`             | `S.filter (f) (xs)`
+`R.filter(pred, xs)`          | `S.filter (pred) (xs)` generalized to Filterable
 `R.find(f, xs)`               | `S.find (f) (xs)` generalized to Foldable
 `R.findIndex()`               |
 `R.findLast()`                | `S.find (f) (S.reverse(xs))`
@@ -172,7 +172,7 @@ Ramda                         | Sanctuary
 `R.reduced()`                 |
 `R.reduceRight()`             |
 `R.reduceWhile()`             |
-`R.reject()`                  |
+`R.reject(pred, xs)`          | `S.reject (pred) (xs)` generalized to Filterable
 `R.remove(n, m, xs)`          | `S.concat (S.take (n) (xs)) (S.takeLast (m) (xs))` returns a Maybe
 `R.repeat(x, n)`              | `S.unfoldr (i => i < n ? S.Just (S.Pair (x) (i + 1)) : S.Nothing) (0)`
 `R.replace()`                 |
