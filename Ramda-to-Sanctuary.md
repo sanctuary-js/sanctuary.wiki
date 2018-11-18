@@ -78,7 +78,7 @@ Ramda                         | Sanctuary
 `R.head(xs)`                  | `S.head (xs)` returns a Maybe
 `R.identical()`               |
 `R.identity(x)`               | `S.I (x)`
-`R.ifElse()`                  |
+`R.ifElse(f, g, h, o)`        | `S.ifElse (f) (g) (h) (o)`
 `R.inc(x)`                    | `S.add (1) (x)`
 `R.indexBy()`                 |
 `R.indexOf()`                 |
