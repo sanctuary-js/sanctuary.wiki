@@ -3,11 +3,11 @@ Ramda                         | Sanctuary
 `R.add(a, b)`                 | `S.add (a) (b)`
 `R.addIndex(f)`               |
 `R.adjust(f, i, xs)`          |
-`R.all(f, xs)`                |
+`R.all(pred, xs)`             | `S.all (pred) (xs)` generalized to Foldable
 `R.allPass(fs, x)`            | `S.allPass (fs) (x)` generalized to Foldable
 `R.always(x)()`               | `S.K (x) (y)`
 `R.and(a, b)`                 | `S.and (a) (b)`
-`R.any(f, x)`                 |
+`R.any(pred, xs)`             | `S.any (pred) (xs)` generalized to Foldable
 `R.anyPass(f, xs)`            | `S.anyPass (f) (xs)` generalized to Foldable
 `R.ap(a, b)`                  | `S.ap (a) (b)`
 `R.aperture()`                |
@@ -22,7 +22,7 @@ Ramda                         | Sanctuary
 `R.both(f, g)`                | `S.allPass ([f, g])` generalized to Foldable
 `R.call(f, x)`                | `f (x)`
 `R.chain(a, b)`               | `S.chain (a) (b)`
-`R.clamp(a, b)`               |
+`R.clamp(a, b, c)`            | `S.clamp (a) (b) (c)`
 `R.clone()`                   |
 `R.comparator()`              |
 `R.complement(f)`             | `S.complement (f)`
@@ -132,7 +132,7 @@ Ramda                         | Sanctuary
 `R.multiply(x, y)`            | `S.mult (x) (y)`
 `R.nAry()`                    |
 `R.negate(x)`                 | `S.negate (x)`
-`R.none()`                    |
+`R.none(pred, xs)`            | `S.none (pred) (xs)` generalized to Foldable
 `R.not(b)`                    | `S.not (b)`
 `R.nth(n, xs)`                | `S.at (n) (xs)` returns a Maybe
 `R.nthArg()`                  |
