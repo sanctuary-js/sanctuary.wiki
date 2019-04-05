@@ -75,14 +75,14 @@ Ramda                         | Sanctuary
 `R.gte(x, y)`                 | `S.gte (y) (x)` generalized to Ord, order is reversed to facilitate partial application
 `R.has()`                     |
 `R.hasIn()`                   |
-`R.head(xs)`                  | `S.head (xs)` returns a Maybe
+`R.head(xs)`                  | `S.head (xs)` generalized to Foldable, returns a Maybe
 `R.identical()`               |
 `R.identity(x)`               | `S.I (x)`
 `R.ifElse(f, g, h, o)`        | `S.ifElse (f) (g) (h) (o)`
 `R.inc(x)`                    | `S.add (1) (x)`
 `R.indexBy()`                 |
 `R.indexOf()`                 |
-`R.init(xs)`                  | `S.init (xs)` returns a Maybe
+`R.init(xs)`                  | `S.init (xs)` generalized to Foldable, returns a Maybe
 `R.insert()`                  |
 `R.insertAll()`               |
 `R.intersection()`            |
@@ -100,7 +100,7 @@ Ramda                         | Sanctuary
 `R.juxt()`                    |
 `R.keys(o)`                   | `S.keys (o)`
 `R.keysIn()`                  |
-`R.last(xs)`                  | `S.last (xs)` returns a Maybe
+`R.last(xs)`                  | `S.last (xs)` generalized to Foldable, returns a Maybe
 `R.lastIndexOf()`             |
 `R.length(xs)`                | `S.size (xs)` generalized to Foldable
 `R.lens()`                    |
@@ -163,7 +163,7 @@ Ramda                         | Sanctuary
 `R.prop(s, o)`                | `S.prop (s) (o)`
 `R.propEq(s, a, o)`           | `S.equals (S.prop (s) (o)) (a)`
 `R.propIs(t, s, o)`           | `S.is (t) (S.prop (s) (o))` `t` must be a Type defined using https://github.com/sanctuary-js/sanctuary-def/#type-constructors
-`R.propOr(x, y, z)`           | `S.compose (S.fromMaybe (x)) (S.get (S.K(true)) (y)) (z)`
+`R.propOr(x, k, m)`           | `S.fromMaybe (x) (S.value (k) (m))`
 `R.props`                     |
 `R.propSatisfies()`           |
 `R.range(n, m)`               | `S.range (n) (m)`
@@ -194,7 +194,7 @@ Ramda                         | Sanctuary
 `R.symmetricDifference()`     |
 `R.symmetricDifferenceWith()` |
 `R.T(x)`                      | `S.K (true) (x)`
-`R.tail(xs)`                  | `S.tail (xs)` returns a Maybe
+`R.tail(xs)`                  | `S.tail (xs)` generalized to Foldable, returns a Maybe
 `R.take(n, xs)`               | `S.take (n) (xs)` returns a Maybe
 `R.takeLast(n, xs)`           | `S.takeLast (n) (xs)` returns a Maybe
 `R.takeLastWhile()`           |
