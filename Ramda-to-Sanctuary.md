@@ -34,7 +34,7 @@ Ramda                         | Sanctuary
 `R.construct()`               |
 `R.constructN()`              |
 `R.contains(xs)`              | `S.elem (xs)` generalized to Foldable
-`R.converge(f, [g, h])`       | `S.pipe ([S.join (Pair), S.bimap (g) (h), S.pair (f)])` accounts for the common case of converging two functions
+`R.converge(f)`               | `S.lift<n> (f)`
 `R.countBy()`                 |
 `R.curry(f)`                  | `S.curry<n> (f)`
 `R.curryN(f)`                 | `S.curry<n> (f)`
