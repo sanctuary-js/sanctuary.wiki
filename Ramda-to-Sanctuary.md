@@ -10,7 +10,7 @@ Ramda                         | Sanctuary
 `R.any(pred, xs)`             | `S.any (pred) (xs)` generalized to Foldable
 `R.anyPass(preds, x)`         | `S.any (S.T (x)) (preds)`
 `R.ap(a, b)`                  | `S.ap (a) (b)`
-`R.aperture()`                |
+`R.aperture()`                | `S.compose (S.unfoldr) (S.lift2 (S.lift2 (S.lift2 (S.Pair))) (S.take) (S.drop))`
 `R.append(x, xs)`             | `S.append (x) (xs)` generalized to Semigroups of Applicative
 `R.apply()`                   |
 `R.applySpec()`               |
