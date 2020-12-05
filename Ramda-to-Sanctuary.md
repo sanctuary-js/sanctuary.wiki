@@ -12,7 +12,7 @@ Ramda                         | Sanctuary
 `R.ap(a, b)`                  | `S.ap (a) (b)`
 `R.aperture()`                | `S.compose (S.unfoldr) (S.lift2 (S.lift2 (S.lift2 (S.Pair))) (S.take) (S.drop))`
 `R.append(x, xs)`             | `S.append (x) (xs)` generalized to Semigroups of Applicative
-`R.apply()`                   |
+`R.apply()`                   | `S.I`
 `R.applySpec()`               |
 `R.ascend()`                  |
 `R.assoc(s, x, o)`            | `S.insert (s) (x) (o)`
